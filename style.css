@@ -1,0 +1,48 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000;
+}
+.Login-WebAnimasi {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.Login-WebAnimasi video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    object-fit: cover;
+}
+.Singin {
+  text-align: center;
+}
+.Singin input {
+  background-color: white;
+}
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+    text-align: center;
+}
+h1 {
+  color: white;
+}
+p {
+  color: white;
+}
+button {
+  width: 200px;
+  padding: 10px;
+}
